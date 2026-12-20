@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — BinCamera</title>
+  <style>
+    :root { color-scheme: light dark; --bg: #fcfaf1; --fg: #191c1b; --muted: #414944; --accent: #17644d; --card: #f0efe5; --border: #c0c9c3; }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg: #101512; --fg: #e0e3e0; --muted: #b1ccc3; --accent: #b5dcc3; --card: #1c221d; --border: #404944; }
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; background: var(--bg); color: var(--fg); line-height: 1.65; }
+    main { max-width: 760px; margin: 0 auto; padding: 40px 20px 64px; }
+    h1 { font-size: 1.9rem; margin: 0 0 6px; letter-spacing: -0.02em; }
+    h2 { font-size: 1.2rem; margin: 28px 0 8px; }
+    p, li { color: var(--fg); }
+    .meta { color: var(--muted); font-size: 0.95rem; margin: 0 0 24px; }
+    .summary { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 16px 20px; margin: 20px 0 28px; }
+    ul { margin: 8px 0; padding-left: 22px; }
+    li { margin: 6px 0; }
+    a { color: var(--accent); }
+    footer { margin-top: 40px; padding-top: 16px; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.9rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Privacy Policy for BinCamera</h1>
+    <p class="meta">Developer: 5re Studios &middot; Package: <code>com.firestudios.bincamera</code> &middot; Effective date: December 20, 2026</p>
+
+    <div class="summary">
+      <strong>Short version:</strong> Your photos, videos, voice notes, scanned PDFs, tags, and inventory records are stored <strong>locally on your device</strong> and are never uploaded to 5re Studios servers. BinCamera has no accounts and no developer backend. Network access is used only by Google AdMob (free version), Google Play Billing (optional Remove Ads purchase), and optional user-initiated AI model downloads.
+    </div>
+
+    <h2>1. Data Stored on Your Device</h2>
+    <p>When you use BinCamera, the following content is saved strictly in your device storage and app database:</p>
+    <ul>
+      <li>Photos, videos, watermarked copies, and multi-page scanned PDFs</li>
+      <li>Voice notes (<code>.m4a</code>) and text notes attached to photos</li>
+      <li>Folders, project hierarchies, inventory items, quantities, SKUs/barcodes, and tags</li>
+      <li>Exported Excel (<code>.xlsx</code>), CSV, PDF, and ZIP archives saved where you choose</li>
+      <li>App settings and optional downloaded ONNX model files</li>
+    </ul>
+    <p>5re Studios does not operate cloud servers and cannot view, access, or recover your files.</p>
+
+    <h2>2. Permissions Used</h2>
+    <ul>
+      <li><strong>Camera:</strong> To take photos, record videos, scan documents, and read barcodes/QR codes on-device.</li>
+      <li><strong>Microphone (optional):</strong> Only when you record video with audio or attach a voice note.</li>
+      <li><strong>Storage / Photo Picker:</strong> To save media, import gallery photos, and write exports to folders you explicitly select through Android's system pickers.</li>
+      <li><strong>Internet &amp; Network State:</strong> Used for advertising and consent (free version), Google Play Billing verification, and optional AI model downloads you tap to start.</li>
+      <li><strong>Advertising ID:</strong> Accessed by Google Mobile Ads SDK for free-tier users, subject to your consent choices and Android system settings.</li>
+    </ul>
+
+    <h2>3. On-Device AI &amp; Optional Model Downloads</h2>
+    <p>Built-in barcode scanning runs locally with no network access. Optional object detection, document corner detection, and OCR models are downloaded only when you explicitly tap Download inside <em>AI Models</em>, fetched directly over HTTPS from open-licensed GitHub or HuggingFace repositories. Those servers receive standard HTTPS request metadata (such as your IP address) when serving the file. All AI inference runs locally on your phone, and ONNX Runtime telemetry is disabled and stripped from the app.</p>
+
+    <h2>4. Third-Party Services</h2>
+    <ul>
+      <li><strong>Google AdMob &amp; User Messaging Platform (UMP):</strong> In the free version, Google AdMob displays banner and occasional export interstitial ads. Google may collect and process your Advertising ID, IP-derived approximate location, ad interaction data, and diagnostic information to serve ads, prevent fraud, and measure performance. Where required by law (such as the EEA, UK, and Switzerland), BinCamera asks for your consent via Google's UMP form before requesting ads. You can review or change your ad privacy choices at any time in <em>Settings &rarr; Ad privacy options</em> (when applicable), or reset/delete your Advertising ID in Android Settings. See <a href="https://policies.google.com/privacy" rel="noopener noreferrer">Google's Privacy Policy</a>.</li>
+      <li><strong>Google Play Billing:</strong> If you buy the optional one-time <em>Remove Ads</em> upgrade, payment is processed directly by Google Play. 5re Studios never receives your card or payment details; BinCamera stores only your purchase entitlement status locally for offline use (excluded from cloud backup). Once purchased, ads are disabled.</li>
+    </ul>
+
+    <h2>5. Backups &amp; Data Deletion</h2>
+    <p>You can move items to Trash, empty Trash, delete notes, or remove downloaded AI models directly inside BinCamera. Uninstalling the app or clearing app storage deletes BinCamera's local database and internal files (original photos saved to folders you picked in shared device storage remain until you delete them yourself). Purchase entitlement cache (<code>billing.xml</code>) is excluded from Android cloud backup and device-to-device transfer.</p>
+
+    <h2>6. Children's Privacy</h2>
+    <p>BinCamera is a general productivity app and is not directed at children under 13 (or the equivalent minimum age in your country). We do not knowingly collect personal information from children.</p>
+
+    <h2>7. Changes to This Policy</h2>
+    <p>We may update this Privacy Policy as BinCamera evolves. Updates will be posted on this page with a revised effective date.</p>
+
+    <h2>8. Contact</h2>
+    <p>If you have questions about this Privacy Policy, contact 5re Studios at <a href="mailto:help.5restudios@outlook.com">help.5restudios@outlook.com</a>.</p>
+
+    <footer>
+      <a href="./">&larr; Back to BinCamera</a>
+    </footer>
+  </main>
+</body>
+</html>
